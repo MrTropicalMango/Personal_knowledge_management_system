@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "personal-knowledge-management-system"
-version = "0.3.0"
+version = "0.4.0a0"
 description = "Local bibliographic JSON importer and SQLite search"
 requires-python = ">=3.11"
 dependencies = []

@@ -11,3 +11,13 @@ data/*
 .DS_Store
 reports/
 private/
+secrets/
+.env.*
+!.env.example
+credentials*.json
+client_secret*.json
+google_drive_client.json
+token*.json
+*_inventory.json
+*.pem
+*.key
