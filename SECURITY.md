@@ -1,0 +1,3 @@
+# Security
+
+This is a public code repository. Never commit real library data, credentials, account identifiers, private folder IDs, database files or exports. Review staged diffs before every push; ignore rules do not protect already tracked files. If a credential is exposed, revoke it immediately and review repository history. Use least-privilege credentials, local Keychain and private output directories. Report vulnerabilities privately to the repository owner rather than posting secrets in issues. API acquisition is read-only; do not grant write access unnecessarily. No full historical secret audit is claimed.

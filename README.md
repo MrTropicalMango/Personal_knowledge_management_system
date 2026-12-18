@@ -1,6 +1,6 @@
 # Personal Knowledge Management System
 
-### Local-first bibliographic data engineering · MVP v0.3.0
+### Local-first bibliographic data engineering · MVP v0.4.0-alpha candidate
 
 A small, working Python pipeline for importing bibliographic JSON, keeping a local catalog consistent, and finding references through SQLite full-text search.
 
@@ -133,3 +133,7 @@ The PKM now includes metadata import adapters for Apple Books and Kindle SQLite 
 Samples, previews, incomplete metadata, and records not confirmed as library entries are distinguished during import. Repeated imports preserve source identities. This is an additive catalog: removing a book upstream does not automatically remove it from PKM. Current download rights and reading access must be verified separately.
 
 Security exclusions are checked during resource search and before opening supported source links. These checks do not replace antivirus scanning. All automated tests use synthetic records. Personal catalogs, exports, security registries, and bibliographic inventories remain outside this public repository.
+
+## API acquisition adapters (alpha)
+
+See [multi-source integration](docs/MULTI_SOURCE.md) for standalone Zotero, Google Drive and Instapaper tools, validation status and privacy boundaries. The existing catalog is unchanged. A synthetic CI workflow is proposed; its results must be checked before release.
